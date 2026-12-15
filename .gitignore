@@ -1,0 +1,11 @@
+/build/
+/dist/
+/lib/
+/linux/channel
+__pycache__/
+*.py[cod]
+*.jks
+*.keystore
+*.apk
+*.idsig
+.env*
